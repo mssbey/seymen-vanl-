@@ -1,0 +1,74 @@
+// Prisma schema — Seymen Vanlı CRM
+// SQLite for simplicity (Plesk-friendly, no external DB server needed)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ─────────────────────────────────────────────────────────────
+// Lead — chatbot or manual contact
+// ─────────────────────────────────────────────────────────────
+model Lead {
+  id        Int      @id @default(autoincrement())
+  name      String
+  phone     String
+  email     String?
+  city      String?
+  ageGroup  String?  // "0-3", "3-6", "6-12", "12-18", "yetiskin", "yasli"
+  duration  String?  // "yeni", "aylar", "yillar"
+  symptoms  String?  // JSON-encoded string array
+  condition String?  // ConditionKey detected by chatbot
+  message   String?  // Free-form transcript / notes
+  source    String   @default("chatbot") // "chatbot" | "manual" | "qr"
+  notes     String?  // Admin notes
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  appointments Appointment[]
+  messages     ChatMessage[]
+
+  @@index([createdAt])
+  @@index([phone])
+}
+
+// ─────────────────────────────────────────────────────────────
+// Appointment — booking attached to a lead
+// ─────────────────────────────────────────────────────────────
+model Appointment {
+  id        Int      @id @default(autoincrement())
+  leadId    Int
+  date      String   // ISO date string (YYYY-MM-DD or label like "Bu hafta içi")
+  time      String   // "Sabah" | "Öğleden sonra" | "Akşam" | "HH:mm"
+  status    String   @default("pending") // "pending" | "confirmed" | "cancelled" | "completed"
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  lead Lead @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  @@index([leadId])
+  @@index([status])
+}
+
+// ─────────────────────────────────────────────────────────────
+// ChatMessage — admin ↔ user web chat (Phase 2)
+// Phase 1 also stores chatbot transcript here
+// ─────────────────────────────────────────────────────────────
+model ChatMessage {
+  id        Int      @id @default(autoincrement())
+  leadId    Int
+  sender    String   // "admin" | "user" | "bot"
+  text      String
+  readAt    DateTime?
+  createdAt DateTime @default(now())
+
+  lead Lead @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  @@index([leadId, createdAt])
+}
