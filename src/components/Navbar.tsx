@@ -59,7 +59,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://wa.me/905000000000"
+            href="https://wa.me/905522093838"
             target="_blank"
             rel="noopener noreferrer"
             className="ml-3 btn-gradient !px-5 !py-2.5 !text-[13px]"
@@ -105,7 +105,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="https://wa.me/905000000000"
+                href="https://wa.me/905522093838"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block text-center btn-gradient mt-3 w-full"

@@ -47,7 +47,7 @@ export default async function LeadsPage({
     take: 200,
   });
 
-  const wa = process.env.NEXT_PUBLIC_WA_NUMBER || "905000000000";
+  const wa = process.env.NEXT_PUBLIC_WA_NUMBER || "905522093838";
 
   return (
     <div className="space-y-6">

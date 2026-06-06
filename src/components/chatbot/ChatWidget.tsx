@@ -22,7 +22,7 @@ import type {
 
 const STORAGE_KEY = "seymen_chat_state_v2";
 const AUTO_OPEN_DELAY = 3000;
-const WA_NUMBER = process.env.NEXT_PUBLIC_WA_NUMBER || "905000000000";
+const WA_NUMBER = process.env.NEXT_PUBLIC_WA_NUMBER || "905522093838";
 
 const TOTAL_STEPS = 8; // greeting → … → confirm_appointment → lead_success
 

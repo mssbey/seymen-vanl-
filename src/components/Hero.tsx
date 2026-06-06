@@ -64,7 +64,7 @@ export default function Hero() {
 
             <div className="flex flex-wrap gap-3 mb-12">
               <motion.a
-                href="https://wa.me/905000000000"
+                href="https://wa.me/905522093838"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ y: -2 }}

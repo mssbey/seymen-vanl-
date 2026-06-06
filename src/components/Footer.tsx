@@ -62,8 +62,8 @@ export default function Footer() {
             <div className="space-y-2.5 text-[13px] text-white/60">
               <p>Cuma Mah. Ali Hatioğlu Sok. No:33</p>
               <p>İnegöl / Bursa</p>
-              <a href="tel:+905000000000" className="block hover:text-primary transition-colors duration-300">
-                +90 (500) 000 00 00
+              <a href="tel:+905522093838" className="block hover:text-primary transition-colors duration-300">
+                +90 (552) 209 38 38
               </a>
             </div>
 

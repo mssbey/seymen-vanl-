@@ -110,7 +110,7 @@ export default function Contact() {
 
             {/* Phone */}
             <motion.a
-              href="tel:+905000000000"
+              href="tel:+905522093838"
               custom={1}
               variants={fadeUp}
               className="group card-modern gradient-border p-7 block"
@@ -126,7 +126,7 @@ export default function Contact() {
                     Telefon
                   </h3>
                   <p className="gradient-text font-semibold text-[16px] mb-0.5">
-                    +90 (500) 000 00 00
+                    +90 (552) 209 38 38
                   </p>
                   <p className="text-muted text-xs tracking-wide">
                     Hemen Ara →
@@ -168,7 +168,7 @@ export default function Contact() {
             {/* CTA Buttons */}
             <motion.div custom={3} variants={fadeUp} className="flex flex-col sm:flex-row gap-4 mt-2">
               <motion.a
-                href="https://wa.me/905000000000"
+                href="https://wa.me/905522093838"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ y: -3 }}
@@ -181,7 +181,7 @@ export default function Contact() {
                 WhatsApp ile Yazın
               </motion.a>
               <motion.a
-                href="tel:+905000000000"
+                href="tel:+905522093838"
                 whileHover={{ y: -3 }}
                 whileTap={{ scale: 0.97 }}
                 className="btn-outline flex-1"
