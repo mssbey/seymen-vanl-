@@ -192,7 +192,7 @@ export function buildStep(step: StepId, ctx: ChatContext): Message[] {
   switch (step) {
     case "greeting":
       return [
-        m("Merhaba 👋 Ben Seymen Asistan."),
+        m("Merhaba 👋 Ben Kişisel Asistan."),
         m("Size en doğru şekilde yardımcı olabilmem için birkaç kısa sorum olacak. Nasıl yardımcı olabilirim?", [
           { label: "Hemen randevu almak istiyorum", next: "ask_name", set: { key: "track", value: "booking" }, icon: "📅" },
           { label: "Konuşma problemi yaşıyorum", next: "ask_age_group", set: { key: "track", value: "speech" }, icon: "💬" },

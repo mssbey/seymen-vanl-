@@ -50,14 +50,14 @@ export default function Contact() {
               <div className="absolute -inset-1 bg-gradient-brand opacity-0 group-hover:opacity-30 blur-xl rounded-3xl transition-opacity duration-700 -z-10" />
 
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3043.7!2d29.5!3d40.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDA0JzQ4LjAiTiAyOcKwMzAnMDAuMCJF!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str"
+                src="https://maps.google.com/maps?q=Altunkalp+%C3%96zel+E%C4%9Fitim+ve+Rehabilitasyon+Merkezi+%C4%B0neg%C3%B6l+Bursa&output=embed&hl=tr"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Konum haritası"
+                title="Altunkalp Özel Eğitim ve Rehabilitasyon Merkezi"
               />
               <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-ink/15 to-transparent pointer-events-none" />
               <div className="absolute top-5 left-5 glass rounded-xl px-4 py-2.5 shadow-medium">

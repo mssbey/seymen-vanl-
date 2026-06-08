@@ -22,7 +22,7 @@ import type {
 
 const STORAGE_KEY = "seymen_chat_state_v2";
 const AUTO_OPEN_DELAY = 3000;
-const WA_NUMBER = process.env.NEXT_PUBLIC_WA_NUMBER || "905522093838";
+const WA_NUMBER = "905522093838";
 
 const TOTAL_STEPS = 8; // greeting → … → confirm_appointment → lead_success
 
@@ -527,7 +527,7 @@ export default function ChatWidget() {
                 </div>
                 <div className="flex-1">
                   <p className="font-display font-semibold text-[15px] leading-tight">
-                    Seymen Asistan
+                    Kişisel Asistan
                   </p>
                   <p className="text-[11.5px] text-white/80 flex items-center gap-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-300" />
